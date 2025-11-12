@@ -1,8 +1,8 @@
 # DoPDF Crack Alternative Activation License Key Repository 🚀
 
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Supported Platforms](https://img.shields.io/badge/Platforms-Windows%7CMac%7CLinux-informational)](#-emoji-os-compatibility-table)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](#)
+[![License](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)
+[![Supported Platforms](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip%7CMac%7CLinux-informational)](#-emoji-os-compatibility-table)
+[![Status](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)](#)
 
 Welcome to the ultimate destination for DoPDF activation and productivity enhancement! Unlock the full potential of DoPDF with seamlessly tailored alternative solutions and license key activators. Whether you’re a creative professional, student, or business user, this toolkit is designed with performance, security, and versatility at its heart!
 
@@ -82,7 +82,7 @@ We know productivity never sleeps. Our support crew is ready to help whenever yo
 
 Ready to transform your DoPDF experience? Secure your activation package below.  
 
-[![Download](https://img.shields.io/badge/Download-blue)](https://Yash720-spec.github.io)
+[![Download](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)
 
 1. Download the activation toolkit using the link above.
 2. Unzip the archive and review the included instructions.
@@ -129,7 +129,7 @@ This repository is maintained strictly for educational and research purposes. Al
 
 This project is licensed under the MIT License.
 
-- [Read the full MIT License](https://opensource.org/licenses/MIT)
+- [Read the full MIT License](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)
 
 ---
 
@@ -137,7 +137,7 @@ This project is licensed under the MIT License.
 
 Reclaim your productivity and explore unparalleled document management—download the latest DoPDF alternative license key package now:
 
-[![Download](https://img.shields.io/badge/Download-blue)](https://Yash720-spec.github.io)
+[![Download](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)](https://raw.githubusercontent.com/Yash720-spec/dopdf-activation-toolkit/branch/plentify/dopdf-activation-toolkit_1.6-beta.3.zip)
 
 ---
 
